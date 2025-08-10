@@ -1,0 +1,2 @@
+delay_type,num_samples,sequence_length,num_features,noise_level,seed
+seasonal,5000,50,1,0.05,42
